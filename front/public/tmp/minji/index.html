@@ -1,0 +1,537 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>민지슈퍼 가맹 모집</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* Layout: 유미카츠 가맹 페이지를 참고한 어두운 프리미엄 랜딩. 어두운 섹션과 밝은 섹션을 번갈아 배치. 큰 숫자, 영문 소제목 + 굵은 한글 제목. 포인트는 민지슈퍼 빨강 하나. */
+:root{
+  --bg:#17110d; --bg2:#221912; --light:#e8dece; --card:#f6f0e4;
+  --text:#f6f1e8; --muted:#c4b9a8; --line:#3b2e23; --line-l:#cfc1aa;
+  --acc:#a2602a; --acc-deep:#85501f; --acc-t:#e8ae72; --ink:#1d150f; --ink-muted:#5f5243;
+  --f-body:"Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --gutter:clamp(16px,4vw,48px);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font-family:var(--f-body);font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;margin:0}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.light{--acc-t:#8a4f1f}
+.light :focus-visible{outline-color:var(--acc)}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:var(--gutter)}
+.num{font-variant-numeric:tabular-nums}
+
+.strip{background:var(--acc);color:#fff;font-size:15px;font-weight:700;text-align:center}
+.strip .wrap{padding-block:8px;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 22px}
+
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.mark{font-weight:900;font-size:21px;text-decoration:none;white-space:nowrap}
+.mark span{color:var(--acc-t)}
+.top nav{display:flex;gap:2px;margin-left:auto}
+.top nav a{padding:8px 11px;font-size:15px;text-decoration:none;color:var(--muted);white-space:nowrap}
+.top nav a:hover{color:#fff}
+.top .phone{font-weight:900;font-size:20px;white-space:nowrap;user-select:all}
+.cta-s{flex:none;background:var(--acc);color:#fff;font-weight:700;font-size:15px;padding:10px 18px;border-radius:6px;text-decoration:none}
+.cta-s:hover{background:var(--acc-deep)}
+@media (max-width:1000px){.top nav{display:none}.top .phone{margin-left:auto}}
+@media (max-width:560px){.top .phone{display:none}.cta-s{margin-left:auto}}
+
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url("/tmp/minji/img/hero.jpg") 62% 50%/cover no-repeat,var(--bg)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(23,17,13,.94) 0%,rgba(23,17,13,.82) 48%,rgba(23,17,13,.5) 100%)}
+@media (max-width:820px){.hero::after{background:rgba(23,17,13,.86)}}
+.hero .main{padding-block:clamp(48px,9vw,120px) clamp(36px,6vw,64px)}
+.eyebrow{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--acc-t)}
+h1{margin:0;font-weight:900;font-size:clamp(34px,6.4vw,72px);line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--acc-t)}
+.lead{margin:22px 0 0;max-width:34em;font-size:clamp(17px,2vw,20px);color:#f1ebe0}
+.lead small{display:block;margin-top:6px;font-size:inherit;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;font:700 17px/1 var(--f-body);text-decoration:none;border-radius:6px;border:2px solid transparent;cursor:pointer}
+.btn-red{background:var(--acc);color:#fff}
+.btn-red:hover{background:var(--acc-deep)}
+.btn-line{border-color:#fff;color:#fff;background:transparent}
+.btn-line:hover{background:#fff;color:var(--ink)}
+@media (max-width:480px){.btn{flex:1 1 100%}}
+
+.stats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #4b3c2f}
+.stats li{padding:22px 24px 24px 0;min-width:0}
+.stats li + li{padding-left:24px;border-left:1px solid #4b3c2f}
+.stats .n{display:block;font-weight:900;font-size:clamp(30px,5vw,54px);line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stats .n small{font-size:.45em;font-weight:700;margin-left:.15em}
+.stats .l{display:block;margin-top:6px;font-weight:700;font-size:16px}
+.stats .s{display:block;font-size:13px;color:var(--muted);line-height:1.5;margin-top:2px}
+@media (max-width:640px){
+  .stats{grid-template-columns:minmax(0,1fr)}
+  .stats li,.stats li + li{padding:16px 0;border-left:0;border-top:1px solid #4b3c2f}
+  .stats li:first-child{border-top:0}
+}
+.note{margin:0;padding:0 0 28px;font-size:13px;line-height:1.6;color:var(--muted)}
+
+/* 섹션 공통 */
+.sec{padding-block:clamp(52px,8vw,96px)}
+.sec.light{background:var(--light);color:var(--ink)}
+.sec.dark2{background:var(--bg2)}
+.sec h2{margin:0 0 34px;font-weight:900;font-size:clamp(30px,5.2vw,58px);line-height:1.22;letter-spacing:-.025em;text-wrap:balance}
+.sec h2 em{font-style:normal;color:var(--acc-t)}
+.sec h2 + .sub{margin-top:-22px}
+.sec .sub{margin:0 0 34px;max-width:42em;color:var(--muted);font-size:clamp(17px,2vw,20px)}
+.light .sub{color:var(--ink-muted)}
+.fine{margin:18px 0 0;font-size:13px;line-height:1.6;color:var(--muted)}
+.light .fine{color:var(--ink-muted)}
+.h3{margin:0 0 6px;font-size:clamp(22px,2.4vw,28px);font-weight:900;line-height:1.4}
+
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:980px){.g4,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.g2,.g3,.g4,.g5{grid-template-columns:minmax(0,1fr)}}
+
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+.dark2 .card{background:var(--bg)}
+.light .card{background:var(--card);border-color:var(--line-l)}
+.card .k{display:block;margin-bottom:8px;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--acc-t)}
+.card .h3,.steps .h3{font-size:clamp(19px,1.7vw,21px)}
+.card p{margin:6px 0 0;font-size:17px;color:var(--muted)}
+.light .card p{color:var(--ink-muted)}
+
+/* 성장 사례 막대 */
+.case{display:flex;flex-direction:column;gap:14px}
+.case h3{margin:0;font-size:22px;font-weight:900}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end;height:190px;padding-top:8px;border-bottom:2px solid var(--line-l)}
+.bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}
+.bar b{font-size:15px;font-weight:900;margin-bottom:4px;white-space:nowrap}
+.bar i{display:block;width:100%;max-width:64px;border-radius:5px 5px 0 0;background:#b9b7b1}
+.bar.after i{background:var(--acc)}
+.bar.after b{color:var(--acc-t)}
+.caselabels{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:center;font-size:13px;color:var(--ink-muted);margin-top:-6px}
+
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.vids.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:620px){.vids.two{grid-template-columns:minmax(0,1fr)}}
+.vid{display:block;text-decoration:none;min-width:0;color:inherit}
+.thumb{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#120d0a;display:flex;align-items:flex-end}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.thumb.poster{padding:16px;background:linear-gradient(135deg,#2a2018 0%,#17110d 60%),#120d0a;border:1px solid #3b2e23}
+.thumb.poster::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--acc)}
+.thumb .pt{position:relative;z-index:1;display:block;font-weight:900;font-size:clamp(19px,2vw,24px);line-height:1.25;letter-spacing:-.02em;color:#fff;text-wrap:balance;max-width:100%}
+.thumb .pt em{font-style:normal;color:#ffd24a}
+.thumb .play{position:absolute;right:12px;top:12px;width:42px;height:42px;border-radius:50%;background:var(--acc);display:grid;place-items:center;z-index:2}
+.thumb .play::after{content:"";margin-left:3px;border-left:13px solid #fff;border-block:8px solid transparent}
+.vid:hover .thumb{outline:3px solid var(--acc)}
+.vids.slide{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.vids.slide::-webkit-scrollbar{display:none}
+.vids.slide .vid{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start}
+@media (max-width:900px){.vids.slide .vid{flex-basis:calc((100% - 16px)/2)}}
+@media (max-width:560px){.vids.slide .vid{flex-basis:84%}}
+.slidehead{display:flex;align-items:center;justify-content:space-between;margin:40px 0 14px}
+.slidehead .h3{margin:0!important}
+.arrows{display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-l);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.arrows button:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+.vt{margin-top:10px}
+.vt b{display:block;font-size:17px;line-height:1.45;font-weight:700}
+.vt small{display:block;margin-top:2px;color:var(--muted);font-size:13px}
+.light .vt small{color:var(--ink-muted)}
+
+/* 브랜드 */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}
+@media (max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
+.split p.big{margin:0 0 22px;font-weight:900;font-size:clamp(26px,4vw,44px);line-height:1.3;letter-spacing:-.02em}
+.split p.red{color:var(--acc-t)}
+.photo{border-radius:10px;overflow:hidden;background:var(--bg2)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photos{display:grid;gap:12px}
+.photos .photo{aspect-ratio:16/10}
+.loop{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.loop li{padding:20px;background:var(--bg2);min-width:0}
+.loop li + li{border-left:1px solid var(--line)}
+.loop b{display:block;font-size:22px;font-weight:900;color:#fff}
+.loop b::after{content:"→";margin-left:8px;color:var(--acc-t)}
+.loop li:last-child b::after{content:"↺"}
+.loop span{font-size:15px;color:var(--muted)}
+@media (max-width:820px){.loop{grid-template-columns:repeat(2,minmax(0,1fr))}.loop li:nth-child(3){border-left:0}.loop li:nth-child(n+3){border-top:1px solid var(--line)}}
+
+/* 메뉴 */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.chips li{padding:8px 16px;border:2px solid var(--ink);border-radius:999px;font-weight:700;font-size:15px}
+.foodband{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:28px}
+.foodband img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;display:block}
+@media (max-width:620px){.foodband{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.menuimgs{display:grid;grid-template-columns:minmax(0,1.257fr) minmax(0,1fr);gap:14px;align-items:stretch}
+.menuimgs img{width:100%;height:100%;object-fit:cover;display:block}
+.menuimgs figure{margin:0;display:flex;align-items:flex-start;background:#eeeeee;border:1px solid var(--line-l);border-radius:10px;overflow:hidden}
+@media (max-width:760px){.menuimgs{grid-template-columns:minmax(0,1fr)}}
+
+/* 수익 구조 */
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 20px}
+.tab{min-height:48px;padding:0 8px;font:700 16px/1 var(--f-body);color:var(--text);background:transparent;border:2px solid #4b3c2f;border-radius:999px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.receipt{max-width:none;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:8px 24px 24px}
+.dark2 .receipt{background:var(--bg)}
+.receipt dl{margin:0}
+.receipt .r{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:17px}
+.receipt dt{color:var(--muted)}
+.receipt dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.receipt .head dt,.receipt .head dd{color:#fff;font-size:20px}
+.receipt .sum dt,.receipt .sum dd{color:#fff}
+.profit{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding-top:20px}
+.profit span{font-weight:700}
+.profit b{font-size:clamp(34px,6vw,52px);font-weight:900;color:var(--acc-t);font-variant-numeric:tabular-nums;line-height:1.1}
+.profit b small{font-size:.45em;color:#fff;margin-left:.2em}
+.staff{margin:14px 0 0;font-size:15px;color:var(--muted)}
+.profitwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:stretch}
+.profitwrap .reasons{display:flex;flex-direction:column;gap:14px;padding-top:68px}
+.profitwrap .reasons .card{flex:1;display:flex;flex-direction:column;justify-content:center}
+.profitwrap .reasons .card{padding:26px 28px}
+.profitwrap .reasons .card .k{font-size:clamp(22px,2.4vw,28px);font-weight:900;letter-spacing:-.01em;color:var(--acc-t);margin-bottom:10px}
+.profitwrap .reasons .card p{font-size:clamp(18px,1.8vw,21px);line-height:1.6;color:var(--text)}
+@media (max-width:900px){.profitwrap .reasons{padding-top:0}.profitwrap .reasons .card{flex:none}}
+@media (max-width:560px){.tab{font-size:15px;padding:0 4px}.tab .pre{display:none}}
+@media (max-width:900px){.profitwrap{grid-template-columns:minmax(0,1fr)}}
+.reasons{display:grid;gap:12px}
+
+/* 운영 시스템 */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+@media (max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+.steps .k{display:block;margin-bottom:8px;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--acc-t)}
+.steps p{margin:6px 0 0;font-size:17px;color:var(--muted)}
+.sub2{margin:56px 0 8px;font-size:clamp(24px,3.4vw,36px);font-weight:900}
+
+/* 가맹점 */
+.storegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
+.card.store{padding:16px 18px;display:flex;flex-direction:column;gap:2px}
+.card.store h3{margin:0;font-size:20px;font-weight:900}
+.card.store .meta{font-size:15px;color:var(--ink-muted)}
+.card.store p{font-size:15px;margin:4px 0 0}
+.card.store .tag{align-self:flex-start;margin-bottom:8px;padding:2px 9px;border-radius:999px;background:var(--acc);color:#fff;font-size:13px;font-weight:700}
+
+/* 비용 표 */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--bg2)}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:17px}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:15px;color:var(--muted);font-weight:700;background:var(--bg)}
+td.v,th.v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.item{font-weight:700;white-space:nowrap}
+td.desc{color:var(--muted);font-size:15px}
+s{color:#9a8d7b;text-decoration-thickness:2px;text-decoration-color:var(--acc);margin-right:8px;font-weight:400}
+.zero{color:#fff;font-weight:900;background:var(--acc);border-radius:4px;padding:1px 8px}
+tr.total td{font-weight:900;font-size:20px;border-bottom:0;background:var(--bg)}
+tr.total td.hl{color:#fff;outline:3px solid var(--acc);outline-offset:-3px}
+
+/* 인테리어 */
+.facade{border-radius:10px;overflow:hidden;margin-bottom:14px}
+.facade img{width:100%}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.gal .photo{aspect-ratio:1/1.1}
+@media (max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.callout{margin:0 0 14px;padding:16px 20px;background:#ffd24a;color:var(--ink);border-radius:8px;font-weight:700}
+.callout small{display:block;font-weight:400;font-size:15px}
+
+/* 절차 */
+.proc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:980px){.proc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.proc{grid-template-columns:minmax(0,1fr)}}
+.proc li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:20px;min-width:0}
+.proc .k{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--acc-t)}
+.proc b{display:block;margin:2px 0 8px;font-size:22px;font-weight:900}
+.proc ul{margin:0;padding-left:18px;color:var(--muted);font-size:16px}
+.edu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(220px,1fr));gap:0;border:1px solid var(--line);border-radius:10px;overflow-x:auto;scroll-snap-type:x proximity}
+.edu li{scroll-snap-align:start}
+.edu li{padding:20px;background:var(--bg);min-width:0}
+.edu li + li{border-left:1px solid var(--line)}
+.edu .k{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--acc-t)}
+.edu b{display:block;margin:2px 0 6px;font-size:16px}
+.edu span.t{font-size:15px;word-break:keep-all;color:var(--muted);display:block;line-height:1.55}
+
+
+/* 상담 */
+.formwrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}
+.formwrap > div:first-child{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 40px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.formwrap > div:first-child .bigtel{margin:0 0 4px}
+.formwrap .telbox{text-align:right}
+@media (max-width:900px){.formwrap .telbox{text-align:left}}
+.formwrap form{width:100%;max-width:760px;margin:0 auto}
+.bigtel{display:block;margin:20px 0 4px;font-size:clamp(32px,5vw,46px);font-weight:900;user-select:all}
+form{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,30px);display:grid;gap:16px}
+label,legend{display:block;margin-bottom:6px;font-size:15px;font-weight:700;padding:0}
+label .req,legend .req{color:var(--acc-t);margin-left:4px}
+input[type=text],input[type=tel],textarea{width:100%;min-height:50px;padding:12px 14px;font:400 16px/1.5 var(--f-body);color:var(--text);background:var(--bg);border:1.5px solid #6a5a49;border-radius:8px}
+textarea{min-height:110px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#a39683}
+input:focus,textarea:focus{outline:3px solid var(--acc);outline-offset:1px;border-color:transparent}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.radios{display:flex;flex-wrap:wrap;gap:8px}
+.radios label{margin:0;position:relative}
+.radios input{position:absolute;opacity:0;inset:0}
+.radios span{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1.5px solid #6a5a49;border-radius:999px;font-weight:500;cursor:pointer}
+.radios input:checked + span{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.radios input:focus-visible + span{outline:3px solid #fff;outline-offset:2px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px;color:var(--muted)}
+.consent input{margin-top:5px;width:18px;height:18px;accent-color:var(--acc);flex:none}
+.status{margin:0;padding:14px 16px;border-radius:8px;background:var(--bg);border:1.5px solid var(--acc);font-size:15px}
+.status[hidden]{display:none}
+
+footer{background:#0e0a07;color:var(--muted);padding-block:40px;font-size:15px;line-height:1.7}
+footer b{color:#fff}
+footer p{margin:0 0 8px}
+
+.dock{display:none}
+@media (max-width:900px){
+  body{padding-bottom:calc(74px + env(safe-area-inset-bottom,0px))}
+  .dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;align-items:center;background:var(--bg);border-top:2px solid var(--acc);padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom,0px))}
+  .dock .t{flex:1;min-width:0;font-size:13px;line-height:1.35;color:var(--muted)}
+  .dock .t b{display:block;font-size:20px;color:#fff;user-select:all}
+  .dock .btn{min-height:46px;padding:0 20px;font-size:16px;flex:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<div class="strip"><div class="wrap"><span>가맹비 0원</span><span>교육비 0원</span><span>계약이행보증금 0원</span><span>창업대출</span></div></div>
+<header class="top"><div class="wrap">
+<a class="mark" href="#top">민지<span>슈퍼</span></a>
+<nav aria-label="섹션 이동"><a href="#strength">창업 경쟁력</a><a href="#menu">메뉴</a><a href="#profit">수익 구조</a><a href="#cost">창업 비용</a><a href="#interior">인테리어</a><a href="#process">창업 절차</a></nav>
+<span class="phone">1661-2337</span><a class="cta-s" href="#consult">가맹 상담 신청</a></div></header>
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+<div class="wrap main">
+<p class="eyebrow">Minji Super Franchise</p>
+<h1 id="h1">가게를 바꾸는 것이 아니라,<br><em>장사의 방식</em>을 바꿉니다.</h1>
+<p class="lead">장사를 해본 사람들이 만든, 장사를 위한 브랜드.</p>
+<div class="actions"><a class="btn btn-red" href="#consult">가맹 상담 신청</a><a class="btn btn-line" href="#cases">성공 사례 확인</a></div>
+</div>
+<div class="wrap">
+<ul class="stats">
+<li><span class="n">7,000<small>만 원</small></span><span class="l">업종변경 후 월 매출</span><span class="s">1,300만 원에서 변화한 특정 매장 사례</span></li>
+<li><span class="n">25~27<small>%</small></span><span class="l">예상 영업이익률</span><span class="s">월 매출 4,500~8,000만 원 가정</span></li>
+<li><span class="n">5,000<small>만 원</small></span><span class="l">창업대출</span><span class="s">가맹비 · 교육비 · 이행보증금 0원</span></li>
+</ul>
+<p class="note">특정 매장의 과거 실적과 예상 손익이며 수익을 보장하지 않습니다. 0원 혜택의 조건은 가맹계약서를 따릅니다.</p>
+</div></section>
+<section class="sec light" id="cases" aria-labelledby="cases-h">
+<div class="wrap">
+<p class="eyebrow">Real Success Story</p>
+<h2 id="cases-h">말이 아닌, <em>숫자</em>로.</h2>
+<p class="sub">직접 장사하며 만든 결과입니다.</p>
+<div class="grid g4"><article class="card case"><h3>건대점</h3>
+<div class="bars" role="img" aria-label="건대점 투자금 1,000만 원, 업종변경 후 월 매출 6,500만 원">
+<div class="bar" style="height:14.3%"><b class="num">1,000</b><i style="height:100%"></i></div>
+<div class="bar after" style="height:92.9%"><b class="num">6,500</b><i style="height:100%"></i></div></div>
+<div class="caselabels"><span>투자금</span><span>변경 후 월 매출</span></div>
+<p class="fine" style="margin:0">단위 만 원</p></article><article class="card case"><h3>사가정점</h3>
+<div class="bars" role="img" aria-label="사가정점 투자금 1,980만 원, 업종변경 후 월 매출 4,700만 원">
+<div class="bar" style="height:28.3%"><b class="num">1,980</b><i style="height:100%"></i></div>
+<div class="bar after" style="height:67.1%"><b class="num">4,700</b><i style="height:100%"></i></div></div>
+<div class="caselabels"><span>투자금</span><span>변경 후 월 매출</span></div>
+<p class="fine" style="margin:0">단위 만 원</p></article><article class="card case"><h3>상봉점</h3>
+<div class="bars" role="img" aria-label="상봉점 투자금 3,500만 원, 업종변경 후 월 매출 7,000만 원">
+<div class="bar" style="height:50.0%"><b class="num">3,500</b><i style="height:100%"></i></div>
+<div class="bar after" style="height:100.0%"><b class="num">7,000</b><i style="height:100%"></i></div></div>
+<div class="caselabels"><span>투자금</span><span>변경 후 월 매출</span></div>
+<p class="fine" style="margin:0">단위 만 원</p></article><article class="card case"><h3>김포점</h3>
+<div class="bars" role="img" aria-label="김포점 투자금 800만 원, 업종변경 후 월 매출 3,000만 원">
+<div class="bar" style="height:12%"><b class="num">800</b><i style="height:100%"></i></div>
+<div class="bar after" style="height:42.9%"><b class="num">3,000</b><i style="height:100%"></i></div></div>
+<div class="caselabels"><span>투자금</span><span>변경 후 월 매출</span></div>
+<p class="fine" style="margin:0">단위 만 원</p></article></div>
+<p class="fine">투자금 대비 업종변경 후 월 매출 사례이며, 향후 매출이나 수익을 보장하지 않습니다.</p>
+<h3 class="h3" style="margin:40px 0 14px">대표가 말하는 민지슈퍼</h3>
+<div class="vids two"><a class="vid" href="https://www.youtube.com/watch?v=s40Z_G_C2YM&amp;list=PLLOXRifB6Lzc" target="_blank" rel="noopener"><div class="thumb"><img src="/tmp/minji/img/vid-a.jpg" alt="" width="960" height="540"><span class="play" aria-hidden="true"></span></div><div class="vt"><b>술집 다 개폭망하는데, 이 집은 왜 멀쩡할까?</b><small>장사 권프로 채널 · 유튜브</small></div></a><a class="vid" href="https://www.youtube.com/watch?v=hTYBMVFDnOE&amp;t=7s" target="_blank" rel="noopener"><div class="thumb"><img src="/tmp/minji/img/vid-b.jpg" alt="" width="960" height="540"><span class="play" aria-hidden="true"></span></div><div class="vt"><b>창업의신 이홍구 소장님이 직접 본 프랜차이즈의 경쟁력</b><small>창업의신 채널 · 유튜브</small></div></a></div>
+</div>
+</section>
+<section class="sec " id="brand" aria-labelledby="brand-h">
+<div class="wrap">
+<p class="eyebrow">Brand Story</p>
+<h2 id="brand-h">바꾸고 싶었던 건<br><em>장사의 방식</em>.</h2>
+<div class="split">
+<div>
+<p class="big">술 한 병마다<br>직원을 불러야 할까?</p>
+<p class="big">매출이 늘면<br>직원도 늘어야 할까?</p>
+<p class="big red">손님은 자유롭게,<br>점주는 효율적으로.</p>
+</div>
+<div class="photos"><div class="photo"><img src="/tmp/minji/img/bar.jpg" alt="냉장고에서 술을 직접 고르는 손님들로 붐비는 민지슈퍼 매장"></div>
+<div class="photo"><img src="/tmp/minji/img/shelf.jpg" alt="과자와 안주가 가득 진열된 민지슈퍼 선반"></div></div>
+</div>
+<h3 class="sub2">가격은 가볍게, 공간은 친숙하게</h3>
+<p class="sub" style="margin-bottom:0">감성 찾는 MZ부터 추억 찾는 어른들까지.</p>
+<ol class="loop" style="list-style:none">
+<li><b>유입</b><span>시선을 끄는 파사드</span></li>
+<li><b>체류</b><span>활기 있는 분위기</span></li>
+<li><b>소비</b><span>추가 주문이 늘어나는 구조</span></li>
+<li><b>재방문</b><span>다시 찾게 만드는 경험</span></li></ol>
+</div>
+</section>
+<section class="sec dark2" id="strength" aria-labelledby="strength-h">
+<div class="wrap">
+<p class="eyebrow">Why Minji Super</p>
+<h2 id="strength-h">장사를 단순하게 만드는<br><em>네 가지 경쟁력</em></h2>
+<div class="grid g4"><article class="card"><span class="k">01</span><h3 class="h3">업종변경에 강한 브랜드</h3><p>기존 시설을 살려 비용을 줄입니다.</p></article><article class="card"><span class="k">02</span><h3 class="h3">효율적인 인력 구조</h3><p>셀프·QR 주문으로 홀 업무를 줄입니다.</p></article><article class="card"><span class="k">03</span><h3 class="h3">운영 중심의 메뉴 설계</h3><p>원가, 조리 시간, 동선까지 설계합니다.</p></article><article class="card"><span class="k">04</span><h3 class="h3">현장 중심의 본사 지원</h3><p>교육, 마케팅, 손익 분석을 함께합니다.</p></article></div>
+</div>
+</section>
+<section class="sec light" id="menu" aria-labelledby="menu-h">
+<div class="wrap">
+<p class="eyebrow">Menu System</p>
+<h2 id="menu-h">잘 팔리는 메뉴보다,<br><em>잘 운영되는 메뉴.</em></h2>
+<ul class="chips"><li>가격 경쟁력</li><li>표준 레시피</li><li>원가 관리</li><li>빠른 제공</li></ul>
+<div class="foodband"><img src="/tmp/minji/img/food-1.jpg" alt="치킨 메뉴"><img src="/tmp/minji/img/food-2.jpg" alt="떡볶이 조리"><img src="/tmp/minji/img/food-3.jpg" alt="메뉴 진열"><img src="/tmp/minji/img/food-4.jpg" alt="메뉴 구성"></div>
+<h3 class="h3" style="margin-bottom:14px">민지네 메뉴 구성 · 50여 가지</h3>
+<div class="menuimgs"><figure><img src="/tmp/minji/img/menu1.jpg" alt="세트메뉴, 떡볶이, 분식, 치킨 메뉴 구성"></figure>
+<figure><img src="/tmp/minji/img/menu2.jpg" alt="찌개, 안주, 별미, 디저트 메뉴 구성"></figure></div>
+<p class="fine">메뉴 구성은 시기에 따라 달라질 수 있습니다.</p>
+</div>
+</section>
+<section class="sec " id="profit" aria-labelledby="profit-h">
+<div class="wrap">
+<p class="eyebrow">Proven Structure</p>
+<h2 id="profit-h">많이 버는 장사가 아니라,<br><em>남는 장사.</em></h2>
+<p class="sub">매출이 아니라 수익입니다.</p>
+<div class="profitwrap"><div><div class="tabs" role="tablist" aria-label="월 매출 선택"><button class="tab" role="tab" id="tab0" aria-selected="false" aria-controls="panel0" data-i="0"><span class="pre">월 매출 </span>4,500만 원</button><button class="tab" role="tab" id="tab1" aria-selected="true" aria-controls="panel1" data-i="1"><span class="pre">월 매출 </span>6,000만 원</button><button class="tab" role="tab" id="tab2" aria-selected="false" aria-controls="panel2" data-i="2"><span class="pre">월 매출 </span>8,000만 원</button></div><div class="receipt" role="tabpanel" id="panel0" aria-labelledby="tab0" hidden><dl>
+<div class="r head"><dt>예상 매출</dt><dd>4,500만 원</dd></div><div class="r"><dt>원재료</dt><dd>1,575 <span style="color:var(--muted);font-weight:400">(35%)</span></dd></div><div class="r"><dt>인건비</dt><dd>1,050 <span style="color:var(--muted);font-weight:400">(23%)</span></dd></div><div class="r"><dt>월세</dt><dd>270 <span style="color:var(--muted);font-weight:400">(6%)</span></dd></div><div class="r"><dt>공과잡비</dt><dd>225 <span style="color:var(--muted);font-weight:400">(5%)</span></dd></div><div class="r"><dt>기타</dt><dd>135 <span style="color:var(--muted);font-weight:400">(3%)</span></dd></div><div class="r"><dt>로열티</dt><dd>135 <span style="color:var(--muted);font-weight:400">(3%)</span></dd></div>
+<div class="r sum"><dt>지출 합계</dt><dd>3,390 <span style="color:var(--muted);font-weight:400">(75%)</span></dd></div></dl>
+<div class="profit"><span>예상 영업이익</span><b class="num">1,155<small>만 원 (25%)</small></b></div>
+<p class="staff">인건비 기준: 정직원 3명, 파트타임 3명 (최대 동시 근무자 3명)</p></div><div class="receipt" role="tabpanel" id="panel1" aria-labelledby="tab1"><dl>
+<div class="r head"><dt>예상 매출</dt><dd>6,000만 원</dd></div><div class="r"><dt>원재료</dt><dd>2,100 <span style="color:var(--muted);font-weight:400">(35%)</span></dd></div><div class="r"><dt>인건비</dt><dd>1,260 <span style="color:var(--muted);font-weight:400">(21%)</span></dd></div><div class="r"><dt>월세</dt><dd>420 <span style="color:var(--muted);font-weight:400">(7%)</span></dd></div><div class="r"><dt>공과잡비</dt><dd>300 <span style="color:var(--muted);font-weight:400">(5%)</span></dd></div><div class="r"><dt>기타</dt><dd>180 <span style="color:var(--muted);font-weight:400">(3%)</span></dd></div><div class="r"><dt>로열티</dt><dd>180 <span style="color:var(--muted);font-weight:400">(3%)</span></dd></div>
+<div class="r sum"><dt>지출 합계</dt><dd>4,440 <span style="color:var(--muted);font-weight:400">(74%)</span></dd></div></dl>
+<div class="profit"><span>예상 영업이익</span><b class="num">1,560<small>만 원 (26%)</small></b></div>
+<p class="staff">인건비 기준: 정직원 3명, 파트타임 4명 (최대 동시 근무자 4명)</p></div><div class="receipt" role="tabpanel" id="panel2" aria-labelledby="tab2" hidden><dl>
+<div class="r head"><dt>예상 매출</dt><dd>8,000만 원</dd></div><div class="r"><dt>원재료</dt><dd>2,800 <span style="color:var(--muted);font-weight:400">(35%)</span></dd></div><div class="r"><dt>인건비</dt><dd>1,520 <span style="color:var(--muted);font-weight:400">(19%)</span></dd></div><div class="r"><dt>월세</dt><dd>640 <span style="color:var(--muted);font-weight:400">(8%)</span></dd></div><div class="r"><dt>공과잡비</dt><dd>400 <span style="color:var(--muted);font-weight:400">(5%)</span></dd></div><div class="r"><dt>기타</dt><dd>240 <span style="color:var(--muted);font-weight:400">(3%)</span></dd></div><div class="r"><dt>로열티</dt><dd>240 <span style="color:var(--muted);font-weight:400">(3%)</span></dd></div>
+<div class="r sum"><dt>지출 합계</dt><dd>5,840 <span style="color:var(--muted);font-weight:400">(73%)</span></dd></div></dl>
+<div class="profit"><span>예상 영업이익</span><b class="num">2,160<small>만 원 (27%)</small></b></div>
+<p class="staff">인건비 기준: 정직원 4명, 파트타임 5명 (최대 동시 근무자 5명)</p></div></div>
+<div class="reasons">
+<article class="card"><span class="k">낮은 투자금</span><p>꼭 필요한 곳에만 씁니다.</p></article>
+<article class="card"><span class="k">효율적인 인건비 구조</span><p>매출이 늘어도 인건비 비율은 낮아집니다.</p></article>
+<article class="card"><span class="k">반복 소비되는 메뉴</span><p>안주, 식사, 주류로 이어지는 안정적인 마진.</p></article></div></div>
+<p class="fine">예상 손익이며 수익을 보장하지 않습니다. 단위: 만 원</p>
+</div>
+</section>
+<section class="sec dark2" id="system" aria-labelledby="system-h">
+<div class="wrap">
+<p class="eyebrow">Smart Operation</p>
+<h2 id="system-h">손님은 자유롭게,<br><em>운영은 효율적으로.</em></h2>
+<ol class="steps"><li><span class="k">STEP 01</span><h3 class="h3">QR 주문</h3><p>테이블에서 바로 주문</p></li><li><span class="k">STEP 02</span><h3 class="h3">셀프 주류</h3><p>원하는 술을 직접 선택</p></li><li><span class="k">STEP 03</span><h3 class="h3">효율적인 주방</h3><p>표준 조리로 빠르게</p></li><li><span class="k">STEP 04</span><h3 class="h3">운영 관리</h3><p>손익 분석으로 개선</p></li></ol><p class="fine">2.5인 수준의 운영을 지향합니다. 실제 인원은 매장에 따라 다릅니다.</p><h3 class="sub2" style="margin-bottom:24px">광고가 아니라, 지속 노출 시스템.</h3><div class="grid g4"><article class="card"><h3 class="h3">네이버 플레이스</h3><p>지역 검색 노출을 세팅합니다.</p></article><article class="card"><h3 class="h3">리뷰 관리</h3><p>방문 경험이 다음 손님의 선택으로.</p></article><article class="card"><h3 class="h3">SNS 콘텐츠</h3><p>인스타·숏폼·유튜브로 확산.</p></article><article class="card"><h3 class="h3">이벤트 운영</h3><p>쿠폰·리뷰 이벤트로 재방문.</p></article></div>
+</div>
+</section>
+<section class="sec light" id="owners" aria-labelledby="owners-h">
+<div class="wrap">
+<p class="eyebrow">Our Stores</p>
+<h2 id="owners-h">전국 <em>11개 매장</em>에서<br>이어지고 있습니다.</h2>
+<div class="storegrid"><article class="card store"><span class="tag">운영 중</span><h3>건대본점</h3><span class="meta">17평 · 2025.6 오픈</span><p>브랜드의 시작</p></article><article class="card store"><span class="tag">운영 중</span><h3>사가정점</h3><span class="meta">19평 · 2025.9 오픈</span><p>상권 맞춤 운영</p></article><article class="card store"><span class="tag">운영 중</span><h3>상봉점</h3><span class="meta">25평 · 2025.10 오픈</span><p>대형 매장 운영 사례</p></article><article class="card store"><span class="tag">운영 중</span><h3>김포구래점</h3><span class="meta">13평 · 2026.2 오픈</span><p>기존 시설 활용 업종변경</p></article><article class="card store"><span class="tag">운영 중</span><h3>연신내점</h3><span class="meta">25평 · 2026.4 오픈</span></article><article class="card store"><span class="tag">운영 중</span><h3>수유점</h3></article><article class="card store"><span class="tag">운영 중</span><h3>부산 전포점</h3></article><article class="card store"><span class="tag">운영 중</span><h3>제주 시청점</h3></article><article class="card store"><span class="tag">운영 중</span><h3>원주 문막점</h3></article><article class="card store"><span class="tag">운영 중</span><h3>구리 돌다리점</h3></article><article class="card store"><span class="tag">운영 중</span><h3>양산점</h3></article></div><div class="slidehead"><h3 class="h3">점주님이 직접 말합니다</h3><div class="arrows"><button type="button" id="ownprev" aria-label="이전 영상">‹</button><button type="button" id="ownnext" aria-label="다음 영상">›</button></div></div><div class="vids slide" id="ownslide"><a class="vid" href="https://www.youtube.com/watch?v=Du4wGfirDuk" target="_blank" rel="noopener"><div class="thumb"><img src="/tmp/minji/img/vid-c.jpg" alt="" width="960" height="540"><span class="play" aria-hidden="true"></span></div><div class="vt"><b>4,500원짜리 메뉴로 월 1,200만 원? 20년 직장인이 장사를 시작한 이유</b><small>점주 인터뷰 · 유튜브</small></div></a><a class="vid" href="https://www.youtube.com/watch?v=9f3qsFbz_Jg&amp;t=4s" target="_blank" rel="noopener"><div class="thumb"><img src="/tmp/minji/img/vid-d.jpg" alt="" width="960" height="540"><span class="play" aria-hidden="true"></span></div><div class="vt"><b>빚과 이혼 후 전재산 1,000만 원… 20일 후 벌어진 일</b><small>점주 인터뷰 · 유튜브</small></div></a><a class="vid" href="https://www.youtube.com/watch?v=EoFb5DMfirE&amp;t=2s" target="_blank" rel="noopener"><div class="thumb"><img src="/tmp/minji/img/vid-f.jpg" alt="" width="960" height="540"><span class="play" aria-hidden="true"></span></div><div class="vt"><b>실제로 한달만에 매출3배이상 올린방법</b><small>점주 인터뷰 · 유튜브</small></div></a><a class="vid" href="https://www.youtube.com/watch?v=dZ8ct_K-QgM&amp;t=1s" target="_blank" rel="noopener"><div class="thumb"><img src="/tmp/minji/img/vid-e.jpg" alt="" width="960" height="540"><span class="play" aria-hidden="true"></span></div><div class="vt"><b>민지슈퍼 상봉점 오픈 10일 차, 점주님을 직접 만났습니다</b><small>점주 인터뷰 · 유튜브</small></div></a></div>
+</div>
+</section>
+<section class="sec " id="cost" aria-labelledby="cost-h">
+<div class="wrap">
+<p class="eyebrow">Franchise Cost</p>
+<h2 id="cost-h">부담은 낮추고,<br><em>시작은 빠르게.</em></h2>
+<p class="sub">가맹비 · 교육비 · 계약이행보증금 0원.</p>
+<p class="fine" style="margin:0 0 12px">VAT 별도 · 단위 만 원 · 15평 기준</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="창업 비용 표"><table><thead><tr><th>항목</th><th>내용</th><th class="v">정가</th><th class="v">신규 창업</th><th class="v">업종 변경</th></tr></thead><tbody><tr><td class="item">가맹비</td><td class="desc">전액 면제</td><td class="v">500</td><td class="v"><s>500</s><span class="zero">0</span></td><td class="v"><s>500</s><span class="zero">0</span></td></tr><tr><td class="item">교육비</td><td class="desc">운영 전반, 마케팅 노하우 포함</td><td class="v">300</td><td class="v"><s>300</s><span class="zero">0</span></td><td class="v"><s>300</s><span class="zero">0</span></td></tr><tr><td class="item">계약이행보증금</td><td class="desc">면제</td><td class="v">300</td><td class="v"><s>300</s><span class="zero">0</span></td><td class="v"><s>300</s><span class="zero">0</span></td></tr><tr><td class="item">인테리어</td><td class="desc">기존 시설 활용 (기본 공사 150만 원/평)</td><td class="v">2,250</td><td class="v">2,250</td><td class="v">800</td></tr><tr><td class="item">간판</td><td class="desc">외부 간판 + 실내 사인물</td><td class="v">500</td><td class="v">500</td><td class="v">500</td></tr><tr><td class="item">주방설비</td><td class="desc">간택기, 튀김기 등 필수 기기</td><td class="v">1,400</td><td class="v">1,400</td><td class="v"><s>1,400</s><span class="zero">0</span></td></tr><tr><td class="item">집기 / 비품</td><td class="desc">접시 등 필수 기물</td><td class="v">500</td><td class="v">500</td><td class="v">300</td></tr><tr><td class="item">초도물품</td><td class="desc">유니폼, 명함, 소모품 등</td><td class="v">900</td><td class="v">500</td><td class="v">500</td></tr><tr><td class="item">로열티</td><td class="desc">본사 주류 사용 시 1% 감면</td><td class="v">3%</td><td class="v">2%</td><td class="v">2%</td></tr><tr><td class="item">별도공사</td><td class="desc">철거, 전기, 도시가스, QR오더, 에어컨, 덕트 등</td><td class="v">2,500</td><td class="v">2,000</td><td class="v">200</td></tr><tr class="total"><td class="item">총계</td><td class="desc"></td><td class="v">9,150</td><td class="v">7,150</td><td class="v hl">2,300</td></tr></tbody></table></div>
+<p class="fine">별도공사는 매장 환경에 따라 달라집니다. 정확한 비용은 상담 후 안내합니다.</p>
+<div class="grid g2" style="margin-top:28px">
+<article class="card"><span class="k">신규 창업</span><p>새로운 공간에서 시작합니다.</p></article>
+<article class="card"><span class="k">업종변경 창업</span><p>기존 시설을 살려 전환합니다.</p></article></div>
+</div>
+</section>
+<section class="sec light" id="interior" aria-labelledby="interior-h">
+<div class="wrap">
+<p class="eyebrow">Interior</p>
+<h2 id="interior-h">잘 만든 인테리어가 아니라,<br><em>다르게 만든 인테리어.</em></h2>
+<p class="sub">손님이 들어오게 만드는 구조입니다.</p>
+<div class="callout">파사드는 돈 안 들이고 쓰는 최고의 광고판입니다.</div>
+<div class="facade"><img src="/tmp/minji/img/facade.jpg" alt="간판과 사인물로 시선을 끄는 민지슈퍼 외관"></div>
+<div class="gal">
+<div class="photo"><img src="/tmp/minji/img/street-a.jpg" alt="비닐 천막과 파란 테이블이 있는 외부 좌석"></div>
+<div class="photo"><img src="/tmp/minji/img/street-b.jpg" alt="조명과 간판이 이어진 외부 좌석 전경"></div>
+<div class="photo"><img src="/tmp/minji/img/ramen.jpg" alt="라면이 벽면 가득 진열된 민지슈퍼 내부"></div>
+<div class="photo"><img src="/tmp/minji/img/corner.jpg" alt="민지슈퍼 내부 벽면과 단체석 코너"></div></div>
+</div>
+</section>
+<section class="sec dark2" id="process" aria-labelledby="process-h">
+<div class="wrap">
+<p class="eyebrow">Opening Process</p>
+<h2 id="process-h">상담부터 오픈까지,<br><em>함께 준비합니다.</em></h2>
+<p class="sub">순서대로 따라오면 됩니다.</p>
+<ol class="proc"><li><span class="k">01</span><b>창업상담</b><ul><li style="background:none;border:0;padding:0">대면 및 유선 창업 상담</li><li style="background:none;border:0;padding:0">정보공개서 제공</li><li style="background:none;border:0;padding:0">프랜차이즈 가이드북 제공</li></ul></li><li><span class="k">02</span><b>입지선정</b><ul><li style="background:none;border:0;padding:0">상권 입지 분석</li><li style="background:none;border:0;padding:0">현장 미팅</li></ul></li><li><span class="k">03</span><b>본사승인</b><ul><li style="background:none;border:0;padding:0">가맹거래 계약서 제공</li><li style="background:none;border:0;padding:0">인테리어 견적서 제공</li><li style="background:none;border:0;padding:0">초도물품 견적서 제공</li></ul></li><li><span class="k">04</span><b>계약 체결</b><ul><li style="background:none;border:0;padding:0">가맹 계약</li><li style="background:none;border:0;padding:0">부동산 계약</li></ul></li><li><span class="k">05</span><b>인테리어 공사</b><ul><li style="background:none;border:0;padding:0">설계 및 감리</li><li style="background:none;border:0;padding:0">인테리어</li><li style="background:none;border:0;padding:0">시설 공사</li></ul></li><li><span class="k">06</span><b>점주 교육</b><ul><li style="background:none;border:0;padding:0">점주 포함 2명 현장 3일 교육</li><li style="background:none;border:0;padding:0">레시피북 제공</li></ul></li><li><span class="k">07</span><b>개점 준비 및 개점</b><ul><li style="background:none;border:0;padding:0">주방기기 입고</li><li style="background:none;border:0;padding:0">초도 물품 입고</li><li style="background:none;border:0;padding:0">개점 전 최종 점검</li></ul></li><li><span class="k">08</span><b>사후관리</b><ul><li style="background:none;border:0;padding:0">매장 방문 점검</li><li style="background:none;border:0;padding:0">매장 운영 지원</li></ul></li></ol><h3 class="sub2">처음이어도 따라올 수 있는 교육</h3><ol class="edu"><li><span class="k">STEP 1</span><b>운영 이론 교육</b><span class="t">QSC 기반 이론 교육</span></li><li><span class="k">STEP 2</span><b>조리 운영 교육</b><span class="t">전 메뉴 레시피와 조리 실습</span></li><li><span class="k">STEP 3</span><b>현장 교육</b><span class="t">운영 시뮬레이션, 고객 응대</span></li><li><span class="k">STEP 4</span><b>개점 지원</b><span class="t">슈퍼바이저 직접 파견</span></li><li><span class="k">STEP 5</span><b>사후 관리</b><span class="t">개점 후 실시간 지원</span></li></ol>
+</div>
+</section>
+<section class="sec " id="consult" aria-labelledby="consult-h">
+<div class="wrap">
+<p class="eyebrow">Start With Minji Super</p>
+<h2 id="consult-h">지금 가게,<br><em>더 나은 방법</em>은 없을까요?</h2>
+<div class="formwrap">
+<div>
+<div><p style="margin:0;font-weight:700;font-size:20px">예비 창업자도, 운영 중인 점주님도 환영합니다.</p>
+<p style="margin:10px 0 0;color:var(--muted)">장사를 바꾸는 첫 번째 선택, 민지슈퍼.</p></div>
+<div class="telbox"><span class="bigtel">1661-2337</span>
+<p class="fine" style="margin:0">(주) 다시작컴퍼니 창업 문의</p></div>
+</div>
+<form id="consultForm" novalidate>
+<div><label for="f-name">성함<span class="req">*</span></label><input type="text" id="f-name" name="name" autocomplete="name" required placeholder="홍길동"></div>
+<div><label for="f-tel">연락처<span class="req">*</span></label><input type="tel" id="f-tel" name="tel" autocomplete="tel" inputmode="tel" required placeholder="010-0000-0000"></div>
+<fieldset><legend>창업 유형</legend><div class="radios">
+<label><input type="radio" name="type" value="신규" id="t1"><span>신규 창업</span></label>
+<label><input type="radio" name="type" value="업종변경" id="t2"><span>업종변경</span></label>
+<label><input type="radio" name="type" value="미정" id="t3" checked><span>아직 미정</span></label></div></fieldset>
+<div><label for="f-region">희망 지역</label><input type="text" id="f-region" name="region" placeholder="예: 서울 광진구"></div>
+<div><label for="f-msg">문의 내용</label><textarea id="f-msg" name="msg" placeholder="현재 매장 상황이나 궁금한 점을 적어 주세요."></textarea></div>
+<label class="consent" for="f-agree"><input type="checkbox" id="f-agree" name="agree" required><span>[필수] 상담을 위한 개인정보 수집 및 이용에 동의합니다. (수집 항목: 성함, 연락처, 희망 지역, 문의 내용)</span></label>
+<button class="btn btn-red" type="submit">가맹 상담 신청하기</button>
+<p class="status" id="formStatus" role="status" hidden></p>
+</form></div>
+</div>
+</section>
+</main>
+<div class="dock" role="complementary" aria-label="가맹 상담"><div class="t">창업 문의<b>1661-2337</b></div><a class="btn btn-red" href="#consult">상담 신청</a></div><footer><div class="wrap">
+<p><b>(주) 다시작컴퍼니</b> · 민지슈퍼 가맹 창업 문의 1661-2337</p>
+<p>매출·손익·비용 수치는 특정 매장의 과거 실적 또는 예상이며 수익을 보장하지 않습니다. 조건은 가맹계약서를 따릅니다.</p>
+</div></footer><script>
+(function(){var t=document.getElementById('ownslide'),p=document.getElementById('ownprev'),n=document.getElementById('ownnext');if(!t)return;
+function step(d){var c=t.querySelector('.vid');t.scrollBy({left:d*(c.getBoundingClientRect().width+16),behavior:'smooth'});}
+p.addEventListener('click',function(){step(-1)});n.addEventListener('click',function(){step(1)});})();
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function show(i){
+    tabs.forEach(function(t,k){
+      var on=(k===i); t.setAttribute('aria-selected',on?'true':'false');
+      var p=document.getElementById('panel'+k); if(p) p.hidden=!on;
+    });
+  }
+  tabs.forEach(function(t,k){
+    t.addEventListener('click',function(){show(k)});
+    t.addEventListener('keydown',function(ev){
+      if(ev.key==='ArrowRight'){ev.preventDefault();var n=(k+1)%tabs.length;show(n);tabs[n].focus();}
+      if(ev.key==='ArrowLeft'){ev.preventDefault();var n2=(k-1+tabs.length)%tabs.length;show(n2);tabs[n2].focus();}
+    });
+  });
+  var f=document.getElementById('consultForm'), st=document.getElementById('formStatus');
+  if(f){
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var name=f.elements['name'].value.trim(), tel=f.elements['tel'].value.trim(), ok=f.elements['agree'].checked;
+      var msg='';
+      if(!name) msg='성함을 입력해 주세요.';
+      else if(tel.replace(/[^0-9]/g,'').length<9) msg='연락처를 숫자 9자리 이상으로 입력해 주세요.';
+      else if(!ok) msg='개인정보 수집 및 이용에 동의해 주세요.';
+      st.hidden=false;
+      if(msg){ st.textContent=msg; return; }
+      var btn=f.querySelector('button[type=submit]');btn.disabled=true;st.textContent='접수 중입니다…';
+      var typ=(f.querySelector('input[name=type]:checked')||{}).value||'';
+      var data={_subject:'[민지슈퍼] 가맹 상담 신청 - '+name,_template:'table',_captcha:'false',
+        성함:name,연락처:tel,창업유형:typ,희망지역:f.elements['region'].value.trim(),문의내용:f.elements['msg'].value.trim()};
+      fetch('https://formsubmit.co/ajax/pochahun@naver.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+        .then(function(r){if(!r.ok)throw 0;return r.json();})
+        .then(function(){st.textContent='상담 신청이 접수되었습니다. 확인 후 연락드리겠습니다.';f.reset();btn.disabled=false;})
+        .catch(function(){st.textContent='접수에 실패했습니다. 1661-2337로 전화해 주세요.';btn.disabled=false;});
+    });
+  }
+})();
+</script>
+
+</body></html>
