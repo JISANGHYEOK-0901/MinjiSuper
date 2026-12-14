@@ -46,11 +46,15 @@
   ],
   "rewrites": [
     {
+      "source": "/tmp/minji",
+      "destination": "/tmp/minji/index.html"
+    },
+    {
       "source": "/images/optimized/(.*)",
       "destination": "/images/optimized/$1"
     },
     {
-      "source": "/((?!api/).*)",
+      "source": "/((?!api/|tmp/minji(?:/|$)).*)",
       "destination": "/index.html"
     }
   ]
